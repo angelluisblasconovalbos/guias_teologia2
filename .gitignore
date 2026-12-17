@@ -1,2 +1,18 @@
+# Salidas generadas por Quartz al previsualizar en local
 public/
+.quartz/
+.quartz-cache/
+node_modules/
+
+# Obsidian (configuración local del vault)
 .obsidian/
+.trash/
+
+# Notas privadas que nunca deben publicarse
+private/
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
