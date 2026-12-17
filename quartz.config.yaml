@@ -2,7 +2,7 @@ extends: default
 configuration:
   pageTitle: Teología 2
   locale: es-ES
-  baseUrl: angelluisblasconovalbos.github.io/teologia2
+  baseUrl: angelluisblasconovalbos.github.io/guias_teologia2
 plugins:
   - source: "@quartz-community/breadcrumbs"
     enabled: false
