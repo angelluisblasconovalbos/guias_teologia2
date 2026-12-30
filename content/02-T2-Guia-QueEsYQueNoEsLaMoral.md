@@ -23,7 +23,11 @@ Guía de estudio para la lectura de: Juan Luis Lorda, *Moral. El arte de vivir*,
 > - Explicar en qué sentido la moral cristiana es una moral revelada, «instrucciones del fabricante».
 
 > [!pregunta] Pregunta inicial
-> Si alguien te dice «en moral, cada uno tiene su opinión», ¿qué le responderías? Al terminar el capítulo, compara tu respuesta con la comparación que hace el autor entre la moral, el piano y la medicina.
+> ¿Se puede aprender a vivir bien? Si crees que sí, ¿cómo y de quién? Si crees que no, ¿por qué?
+>
+> <span style="color:#2e8b57;font-weight:700">Antes pensaba · Ahora pienso</span>
+>
+> Escribe ahora dos o tres líneas que empiecen por «Antes pensaba que…». No busques la respuesta correcta: anota lo que piensas hoy. Las necesitarás al terminar.
 
 > [!conceptos] Conceptos clave
 > - **Moral:** del latín *mos, moris*, «costumbre». Para el autor, el arte de vivir bien, es decir, de vivir como corresponde a un ser humano.
@@ -33,7 +37,105 @@ Guía de estudio para la lectura de: Juan Luis Lorda, *Moral. El arte de vivir*,
 > - **Moral revelada:** moral que no se presenta como invento humano, sino como enseñanza de Dios: las «instrucciones del fabricante».
 > - **Prejuicio cronológico:** expresión de C. S. Lewis: creer que todo lo antiguo está superado solo por ser antiguo.
 
+## Durante la lectura
+
+El capítulo se lee en unos 40 minutos. Está dividido en cuatro tramos, que son sus cuatro apartados. Si prefieres leerlo en dos sesiones, haz la pausa después del tramo 2.
+
+En cada tramo, lee primero las palabras difíciles y después el texto. Al acabar, responde la pregunta sin mirar el texto y abre la comprobación.
+
+### Tramo 1 · Lo que no es la moral (7 minutos)
+
+El autor recoge las ideas sobre la moral que se oyen en la calle.
+
+- **Sobreentendido:** lo que se da por supuesto sin decirlo.
+- **Utilitarista:** que juzga una acción solo por sus consecuencias útiles o perjudiciales.
+- **Casuística:** discusión caso por caso («¿y si solo un poco?»).
+
+> [!errores] No confundas lo que el autor describe con lo que piensa
+> En este tramo expone opiniones corrientes que no comparte, y a veces las cuenta con la voz de quienes las defienden. Su propia respuesta empieza en el tramo siguiente.
+
+> [!pregunta] Comprueba
+> Casi todos diríamos que está mal maltratar a un animal. ¿Por qué, según el autor, cuesta explicarlo si la moral es solo un acuerdo para convivir?
+>
+> > [!soluciones]- Comprobación
+> > Porque quien maltrata a su perro en privado no impide la convivencia. Se puede alegar que acabará maltratando a personas, pero al autor ese argumento no le parece muy sólido. Si solo contamos con ese acuerdo, la pregunta queda sin una buena respuesta.
+
+### Tramo 2 · Lo que es la moral (11 minutos)
+
+El autor da tres definiciones de la moral, una detrás de otra. Cópialas en tu cuaderno a medida que aparezcan.
+
+- **Maestría:** dominio completo de un arte.
+- **Patrimonio instintivo:** conjunto de conductas que un ser vivo trae de nacimiento, sin aprenderlas.
+- **Correa de transmisión:** pieza que lleva el movimiento de una parte de la máquina a otra. Aquí, lo que lleva una decisión a la práctica.
+
+> [!errores] No confundas «arte» con «cuestión de gustos»
+> Al principio del capítulo, el arte aparece como algo subjetivo. Aquí la palabra tiene otro sentido: un saber hacer que se aprende y se practica, como el de quien talla la madera o toca el piano.
+
+> [!pregunta] Comprueba
+> Un animal no necesita que le enseñen a vivir. ¿Por qué el ser humano sí?
+>
+> > [!soluciones]- Comprobación
+> > El animal se guía por sus instintos y le basta. El ser humano nace con muy pocos instintos y, además, es libre. Tiene capacidades propias, como hablar, tratar a los demás o usar la libertad, que solo se despliegan si otros lo educan.
+
+### Tramo 3 · Moral como arte (15 minutos)
+
+Es el tramo más largo. Haz una pausa a la mitad, antes del párrafo que empieza por «El saber moral es difícil y delicado».
+
+- **Indicio:** señal que orienta, sin llegar a ser una prueba segura.
+- **Estridencia:** sonido agudo y desagradable. Aquí, lo que «chirría» en una mala acción.
+
+> [!pregunta] Comprueba en la pausa
+> Según el autor, puedes proponerte tener buenos amigos, pero no decidir en qué consiste la amistad. ¿Qué quiere decir? Pon un ejemplo.
+>
+> > [!soluciones]- Comprobación
+> > Que la amistad tiene sus propias leyes, y nosotros las descubrimos, no las inventamos. Por ejemplo: si solo busco a alguien cuando necesito sus apuntes, eso no es amistad, aunque yo la llame así.
+
+> [!pregunta] Comprueba al terminar
+> Hay personas que disfrutan haciendo sufrir. ¿Qué concluye de ahí el autor, y qué no concluye?
+>
+> > [!soluciones]- Comprobación
+> > Concluye que el sentido moral natural se puede deformar, igual que se puede perder el buen gusto. No concluye que la opinión de esas personas valga lo mismo que la de los demás.
+
+### Tramo 4 · La moral cristiana (9 minutos)
+
+El autor pasa de lo que todos podemos percibir a lo que propone la moral cristiana.
+
+- **Tangible:** que se puede tocar o comprobar con facilidad.
+- **Zulúes y bantúes:** pueblos africanos (los zulúes son uno de los pueblos bantúes). El autor los usa como ejemplo de culturas que un occidental tardaría años en conocer.
+- **Esnobismo:** imitar lo que está de moda para parecer distinguido.
+- **Sucedáneo:** producto que imita a otro sin tener su calidad.
+
+> [!pregunta] Comprueba
+> ¿Por qué, según el autor, no se puede elegir una moral como se elige un producto en el supermercado?
+>
+> > [!soluciones]- Comprobación
+> > Porque no basta con mirar el envoltorio y el precio. Habría que saber por experiencia si cada moral hace digna la vida, y cada «prueba» requiere una vida entera.
+
 ## Después de leer
+
+> [!pregunta] Vuelve a tu respuesta inicial
+> <span style="color:#2e8b57;font-weight:700">Antes pensaba · Ahora pienso</span>
+>
+> Relee lo que escribiste y complétalo: «Ahora pienso que…, porque…». Si no has cambiado de idea, escribe qué razón nueva tienes para mantenerla.
+
+> [!pregunta] Piensa sobre una tesis del autor
+> <span style="color:#2e8b57;font-weight:700">Afirmar · Apoyar · Cuestionar</span>
+>
+> «En cierto modo, se podría decir que la moral no es otra cosa que la estética del espíritu».
+>
+> - **Afirmar:** explica con tus palabras qué sostiene el autor.
+> - **Apoyar:** busca en el capítulo una razón o un ejemplo que lo respalde.
+> - **Cuestionar:** escribe una duda o una dificultad. Por ejemplo, ¿hay acciones buenas que a primera vista no parecen bellas?
+
+> [!pregunta] Caso breve
+> En el grupo de amigos de Marta se burlan a menudo de un compañero de clase. A ella le parece mal, y cada vez se propone decir algo. Pero llega el momento, se calla y luego se siente mal. Te pide consejo. ¿Qué le recomendarías **primero**?
+>
+> - a) Que piense a fondo por qué está mal burlarse, para tener razones claras.
+> - b) Que empiece por un gesto pequeño, como no reírse o cambiar de tema, y lo repita cada vez.
+> - c) Que se fije en alguien a quien admire por su valentía y trate de imitarlo.
+>
+> Elige una sola opción y defiéndela en tres líneas con una idea del capítulo. Las tres tienen algo a favor: lo importante es que expliques qué le falta a Marta y por qué tu consejo responde a eso mejor que los otros.
+
 
 > [!resumen] Resumen del capítulo
 > El autor empieza por despejar malentendidos: la moral no es un juego de premios y sanciones, ni se reduce a la buena intención, ni a un mínimo de normas acordadas para convivir.
@@ -84,5 +186,6 @@ Guía de estudio para la lectura de: Juan Luis Lorda, *Moral. El arte de vivir*,
 > > 4. **b)** Las instrucciones completan y perfeccionan el conocimiento que podemos alcanzar por nuestra cuenta.
 
 > [!conexiones] Conexiones
+> - En [[01-T2-Guia-PensarLaFe|Pensar la fe]] viste que la fe y la razón vienen del mismo Dios y no se contradicen. ¿Cómo se refleja esa idea cuando el autor compara la moral cristiana con las «instrucciones del fabricante»?
 > - [[03-T2-Guia-LaVozDeLaNaturaleza|Tema 3. La voz de la naturaleza]] desarrolla qué significa vivir «como corresponde a un hombre»: la inteligencia que abre a bienes y deberes.
 > - [[14-T2-Guia-ElEspirituDeCristo|Tema 14. El Espíritu de Cristo]] cierra el libro volviendo a esta definición: la moral cristiana como «el arte de vivir en Cristo».
