@@ -1,10 +1,10 @@
 ---
-title: "Tema 1. Pensar la fe"
+title: "Tema 1. La verdad os hará libres"
 tipo: guía de estudio
 asignatura: Teología 2
 tema: 1
-unidad: "Pensar la fe: lo que la moral necesita saber del hombre"
-lectura: "[[01-T2-Lectura-PensarLaFe|Lectura de repaso: Pensar la fe]]"
+unidad: "La verdad os hará libres: repaso y primer ensayo del TBL"
+lectura: "[[01-T2-Lectura-PensarLaFe|Lectura de repaso: La verdad os hará libres]]"
 siguiente: "[[02-T2-Guia-QueEsYQueNoEsLaMoral|Tema 2. ¿Qué es y qué no es la moral?]]"
 idioma: es
 convenciones:
@@ -12,7 +12,7 @@ convenciones:
   - "Clase introductoria: sirve para aprender la dinámica TBL (iRAT, tRAT, apelaciones y caso 4S) con contenidos conocidos."
 ---
 
-Guía de estudio para la lectura de repaso: *Pensar la fe* (texto del docente con nociones de Antropología, Ética y Teología 1).
+Guía de estudio para la lectura de repaso: *La verdad os hará libres* (texto del docente con nociones de Antropología, Ética y Teología 1).
 
 ## Antes de leer
 
@@ -20,7 +20,7 @@ Guía de estudio para la lectura de repaso: *Pensar la fe* (texto del docente co
 > Al terminar esta unidad serás capaz de:
 > - Distinguir el conocimiento de los sentidos del de la inteligencia, y explicar qué es la razón práctica.
 > - Explicar qué es la voluntad («apetito racional»), distinguir entre querer y tener ganas, y describir las pasiones del apetito sensible.
-> - Explicar la libertad como capacidad de decidir sobre uno mismo, distinguir la libertad *de* y la libertad *para*, e identificar lo que la disminuye.
+> - Explicar la libertad como capacidad de decidir sobre uno mismo, distinguir la libertad de coacción, la psicológica y la interior, e identificar lo que disminuye cada una.
 > - Explicar qué es la teología («la fe que busca entender») y por qué, para la Iglesia católica, la fe y la razón no se oponen.
 > - Distinguir el principio luterano de la *sola fide* (sobre la justificación) del de la *sola Scriptura* y la desconfianza hacia la razón (sobre el método), y explicar qué consecuencia tiene para la moral.
 
@@ -31,7 +31,7 @@ Guía de estudio para la lectura de repaso: *Pensar la fe* (texto del docente co
 > - **Inteligencia:** capacidad de conocer qué son las cosas y juzgar con verdad. La **razón práctica** juzga qué conviene hacer; de ella nace la conciencia.
 > - **Voluntad:** capacidad de querer y decidir el bien que presenta la inteligencia (*apetito racional*).
 > - **Apetito sensible:** inclinación que despiertan los sentidos y la imaginación; origen de las pasiones (concupiscible e irascible).
-> - **Libertad *de* y libertad *para*:** no estar coaccionado; capacidad de orientar la propia vida hacia el bien verdadero.
+> - **Libertad de coacción, psicológica e interior:** que nadie me impida desde fuera hacer lo decidido; que mi querer siga a la inteligencia, y no al instinto o a una adicción; que sea capaz de conocer el bien verdadero, quererlo y orientar hacia él la vida.
 > - **Bien y felicidad:** todos obramos por algún bien y buscamos una vida lograda.
 > - **Revelación y fe:** Dios que se da a conocer; la respuesta libre del hombre que se fía de Él.
 > - **Teología:** *fides quaerens intellectum*, «la fe que busca entender»: pensar la revelación con la ayuda de la razón.
@@ -56,7 +56,7 @@ Guía de estudio para la lectura de repaso: *Pensar la fe* (texto del docente co
 > - **«Los sentimientos son malos y hay que suprimirlos.»**
 >   Lo que dice el texto: Las pasiones no son malas en sí mismas; hay que educarlas e integrarlas. La herida del pecado no es tenerlas, sino que no obedezcan del todo.
 > - **«Ser libre es hacer lo que me apetece.»**
->   Lo que dice el texto: Eso es solo libertad *de*. La libertad plena es disponer de uno mismo para el bien; los vicios la reducen.
+>   Lo que dice el texto: Eso es, como mucho, libertad de coacción. La libertad interior es la capacidad de conocer y querer el bien verdadero; los vicios la reducen.
 > - **«La fe es creer sin pensar; la razón le estorba.»**
 >   Lo que dice el texto: La fe busca entender. Fe y razón vienen del mismo Dios y no se contradicen: son como dos alas.
 > - **«Lo que separa a católicos y luteranos en el método es la *sola fide*.»**
@@ -95,4 +95,4 @@ Guía de estudio para la lectura de repaso: *Pensar la fe* (texto del docente co
 > - [[02-T2-Guia-QueEsYQueNoEsLaMoral|Tema 2. ¿Qué es y qué no es la moral?]] presenta la moral cristiana como moral revelada que «completa y perfecciona» lo que podemos saber por nosotros mismos: la relación entre fe y razón de esta lectura.
 > - [[03-T2-Guia-LaVozDeLaNaturaleza|Tema 3. La voz de la naturaleza]] parte de la inteligencia que descubre bienes y deberes: la moral que la razón puede alcanzar.
 > - [[05-T2-Guia-LaDebilidadHumana|Tema 5. La debilidad humana]] estudia por qué no siempre hacemos lo que decidimos: la herida del pecado y las pasiones.
-> - [[06-T2-Guia-ElHorizonteDeLaLibertad|Tema 6. El horizonte de la libertad]] profundiza en la libertad con otro vocabulario: la libertad exterior e interior, y los obstáculos de esta, la ignorancia y la debilidad.
+> - [[06-T2-Guia-ElHorizonteDeLaLibertad|Tema 6. El horizonte de la libertad]] profundiza en la libertad interior, que distingue de la exterior, y en sus obstáculos: la ignorancia y la debilidad.

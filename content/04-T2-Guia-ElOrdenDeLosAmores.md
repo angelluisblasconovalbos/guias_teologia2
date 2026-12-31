@@ -143,7 +143,7 @@ El autor explica por qué existe una moral revelada y presenta los Diez Mandamie
 > [!pregunta] Repaso del primer módulo
 > Con este tema se cierra el primer módulo, y la prueba incluye también los tres temas anteriores. Vuelve a sus guías y repasa los conceptos clave y los malentendidos frecuentes:
 >
-> - [[01-T2-Guia-PensarLaFe|Pensar la fe]]
+> - [[01-T2-Guia-PensarLaFe|La verdad os hará libres]]
 > - [[02-T2-Guia-QueEsYQueNoEsLaMoral|¿Qué es y qué no es la moral?]]
 > - [[03-T2-Guia-LaVozDeLaNaturaleza|La voz de la naturaleza]]
 >
@@ -157,7 +157,7 @@ El autor explica por qué existe una moral revelada y presenta los Diez Mandamie
 >
 > Como somos limitados, hace falta medida y un orden de prioridades. La conciencia es el juicio de la inteligencia que advierte qué hay que hacer; la decisión de seguirla viene después. Es exquisitamente personal, pero no depende de los gustos: capta la realidad y puede equivocarse.
 >
-> El sentido moral natural acierta cuando percibe con claridad la razón de bien o de mal; la presión social puede encubrirla. Por eso existe una moral revelada, condensada en el Decálogo, que no coarta la conciencia sino que la ilustra.
+> El sentido moral natural acierta cuando percibe con claridad la razón de bien o de mal; la presión social puede encubrirla. Por eso existe una moral revelada, condensada en el Decálogo, que no coarta la conciencia, sino que la ilustra.
 
 > [!errores] Malentendidos frecuentes
 > - **«Seguir la conciencia es hacer lo que uno siente o decide.»**

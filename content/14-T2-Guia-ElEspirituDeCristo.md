@@ -82,6 +82,6 @@ Guía de estudio para la lectura de: Juan Luis Lorda, *Moral. El arte de vivir*,
 
 > [!conexiones] Conexiones
 > - [[02-T2-Guia-QueEsYQueNoEsLaMoral|Tema 2. ¿Qué es y qué no es la moral?]] definió la moral como «el arte de vivir»; este capítulo cierra el círculo.
-> - [[11-T2-Guia-ConTodasLasFuerzasDelAlma|Tema 11. Con todas las fuerzas del alma]] es el capítulo que el autor cita como «capítulo 10» al hablar del trato con Dios: en la numeración de estos archivos corresponde al 11.
+> - [[11-T2-Guia-ConTodasLasFuerzasDelAlma|Tema 11. Con todas las fuerzas del alma]] es el tema al que remite esta lectura cuando habla del trato con Dios.
 > - [[13-T2-Guia-ElCuerpoDeCristo|Tema 13. El Cuerpo de Cristo]] presentó los sacramentos, por los que se recibe esta vida de Cristo.
 > - *Semejantes a Dios* (caps. 1 y 2) presenta la santidad como semejanza con Cristo y obra del Espíritu: es el horizonte de la «moral de máximos» de este capítulo.

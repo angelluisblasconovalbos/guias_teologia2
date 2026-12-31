@@ -186,6 +186,6 @@ El autor pasa de lo que todos podemos percibir a lo que propone la moral cristia
 > > 4. **b)** Las instrucciones completan y perfeccionan el conocimiento que podemos alcanzar por nuestra cuenta.
 
 > [!conexiones] Conexiones
-> - En [[01-T2-Guia-PensarLaFe|Pensar la fe]] viste que la fe y la razón vienen del mismo Dios y no se contradicen. ¿Cómo se refleja esa idea cuando el autor compara la moral cristiana con las «instrucciones del fabricante»?
+> - En [[01-T2-Guia-PensarLaFe|La verdad os hará libres]] viste que la fe y la razón vienen del mismo Dios y no se contradicen. ¿Cómo se refleja esa idea cuando el autor compara la moral cristiana con las «instrucciones del fabricante»?
 > - [[03-T2-Guia-LaVozDeLaNaturaleza|Tema 3. La voz de la naturaleza]] desarrolla qué significa vivir «como corresponde a un hombre»: la inteligencia que abre a bienes y deberes.
 > - [[14-T2-Guia-ElEspirituDeCristo|Tema 14. El Espíritu de Cristo]] cierra el libro volviendo a esta definición: la moral cristiana como «el arte de vivir en Cristo».
