@@ -143,7 +143,7 @@ El autor explica por qué existe una moral revelada y presenta los Diez Mandamie
 > [!pregunta] Repaso del primer módulo
 > Con este tema se cierra el primer módulo, y la prueba incluye también los tres temas anteriores. Vuelve a sus guías y repasa los conceptos clave y los malentendidos frecuentes:
 >
-> - [[01-T2-Guia-PensarLaFe|La verdad os hará libres]]
+> - [[01-T2-Guia-LaVerdadOsHaraLibres|La verdad os hará libres]]
 > - [[02-T2-Guia-QueEsYQueNoEsLaMoral|¿Qué es y qué no es la moral?]]
 > - [[03-T2-Guia-LaVozDeLaNaturaleza|La voz de la naturaleza]]
 >
